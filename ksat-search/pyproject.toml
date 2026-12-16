@@ -1,0 +1,25 @@
+[project]
+name = "ksat-search"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "shen", email = "shen5631@naver.com" }
+]
+requires-python = ">=3.14"
+dependencies = [
+    "chromadb>=1.5.9",
+    "langchain-chroma>=1.2.0",
+    "langchain-community>=0.4.2",
+    "langchain-openai>=1.8.10",
+    "langchain-text-splitters>=1.2.0",
+    "pypdf>=7.4.0",
+    "python-dotenv>=1.2.4",
+]
+
+[project.scripts]
+ksat-search = "ksat_search:main"
+
+[build-system]
+requires = ["uv_build>=0.12.5,<0.13.0"]
+build-backend = "uv_build"
